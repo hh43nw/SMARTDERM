@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMARTDERM</title>
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+  <!-- CUSTOM CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="menu-btn">
+    <i class="fas fa-bars fa-2x"></i>
+  </div>
+
+  <div class="container">
+    <!-- Navigation -->
+    <nav class="nav-main">
+      <!-- Brand -->
+      <img src="./assets/smart_derm_logo.png" alt="TechNews Logo" class="nav-brand">
+      <!-- Left Nav -->
+      <ul class="nav-menu">
+        <li>
+          <a href="#">Inicio</a>
+        </li>
+        <li>
+          <a href="#">Mis Cursos</a>
+        </li>
+        <li>
+          <a href="#">Próximos Desarrollos</a>
+        </li>
+        <li>
+          <a href="#">Cursos Disponibles</a>
+        </li>
+        <li>
+          <a href="semilleros.html">Semilleros</a>
+        </li>
+        <li>
+          <a href="congresos.html">Congresos</a>
+        </li>
+        <li>
+          <a href="#">Más</a>
+        </li>
+        <li>
+          <a href="#" class="titulo">SMARTDERM</a>
+        </li>
+      </ul>
+
+      <!-- Right Nav -->
+      <ul class="nav-menu-right">
+        <li>
+          <a href="#">
+            <i class="fas fa-search"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- SHOWCASE -->
+    <header class="showcase">
+      <h2>Campus Virtual SmartDerm</h2>
+      <p>Bienvenido a nuestro Campus Virtual SmartDerm, donde la educación se encuentra con la innovación médica. Explora nuestra plataforma digital diseñada para ofrecerte acceso directo a cursos de calidad, recursos educativos clínicos y herramientas interactivas que enriquecen tu experiencia académica. </p>
+      <a href="#" class="btn" onclick="showLogin()">Iniciar Sesión <i class="fas fa-chevron-right"></i>
+      </a>
+    </header>
+
+    <!-- NEWS CARDS -->
+    <p class="cursos">Prueba nuestros cursos</p>
+    <div class="news-cards">
+      <div>
+        <img src="./assets/introdermat.png" alt="" />
+        <h3>Introducción a la dermatología clínica</h3>
+        <p>Curso básico que presenta la anatomía y fisiología de la piel, así como los principios del diagnóstico y tratamiento de las enfermedades dermatológicas más frecuentes.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/enfermedadesdelapiel.jpg" alt="" />
+        <h3>Diagnóstico de enfermedades cutáneas comunes</h3>
+        <p>Formación enfocada en identificar lesiones y síntomas característicos de patologías frecuentes como acné, dermatitis o psoriasis, utilizando métodos clínicos y herramientas diagnósticas.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/dermatologia-scaled.jpg" alt="" />
+        <h3>Dermatología para atención primaria</h3>
+        <p>Curso dirigido a médicos generales y personal de salud que necesitan reconocer, evaluar y manejar problemas dermatológicos básicos en la consulta diaria.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/derma-pedriatica.png" alt="" />
+        <h3>Dermatología pediátrica avanzada</h3>
+        <p>Programa especializado en el diagnóstico y tratamiento de enfermedades cutáneas en niños, incluyendo afecciones congénitas, infecciosas y dermatológicas propias de la infancia.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Card Banner 1-->
+    <section class="cards-banner-one">
+      <div class="content">
+        <h2>Congresos</h2>
+
+        <p>En esta sección podrás consultar los congresos, encuentros académicos y eventos científicos relacionados con la dermatología que se realizan a través de la plataforma. Estos espacios están destinados a la actualización profesional, la difusión de avances científicos y el intercambio de conocimientos entre especialistas, investigadores y estudiantes interesados en el área dermatológica.</p>
+        <a href="congresos.html" class="btn">Más Información <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </section>
+
+    <!-- NEWS CARDS -->
+    <div class="news-cards">
+      <div>
+        <img src="./assets/cancer-en-la-piel.jpg" alt="" />
+        <h3>Tratamientos innovadores para cáncer de piel</h3>
+        <p>Curso que analiza terapias modernas para el manejo del cáncer cutáneo, como cirugía especializada, terapias dirigidas y nuevas tecnologías de diagnóstico temprano.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/usofotografiasdermatologia.jpg" alt="" />
+        <h3>Fotografía dermatológica para diagnóstico</h3>
+        <p>Formación práctica sobre técnicas de fotografía médica que permiten documentar lesiones cutáneas con precisión y facilitar su seguimiento clínico y diagnóstico.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/dermafacial.png" alt="" />
+        <h3>Tratamientos con láser y rellenos dérmicos</h3>
+        <p>Curso de dermatología estética que enseña el uso de tecnologías láser y sustancias de relleno para tratar arrugas, cicatrices y otros problemas cutáneos con fines médicos y estéticos.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+      <div>
+        <img src="./assets/Dermaia.png" alt="" />
+        <h3>Uso de inteligencia artificial en dermatología</h3>
+        <p>Curso que explora cómo los algoritmos de aprendizaje automático y el análisis de imágenes pueden ayudar a detectar y clasificar enfermedades de la piel con mayor precisión.
+        </p>
+        <a href="#">Ver Más <i class="fas fa-angle-double-right"></i></a>
+      </div>
+    </div>
+
+    <!-- third card -->
+    <section class="cards-banner-two">
+      <div class="content">
+        <h2>Semilleros</h2>
+
+        <p>En este apartado encontrarás información sobre los semilleros de investigación disponibles dentro de la plataforma. Estos espacios están orientados al desarrollo académico y científico en el área de la dermatología, permitiendo a estudiantes y profesionales participar en proyectos, fortalecer sus habilidades investigativas y colaborar con otros miembros de la comunidad dermatológica. Aquí podrás conocer las líneas de investigación, actividades y oportunidades de participación en cada semillero.</p>
+        <a href="semilleros.html" class="btn">Más Información <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </section>
+
+  <!-- Footer Links -->
+  <div class="footer-links">
+    <div class="footer-container">
+      <ul>
+        <li>
+          <a href="#">
+            <h3>Title One</h3>
+          </a>
+        </li>
+        <li>
+          <a href="#">Blockchain</a>
+        </li>
+        <li>
+          <a href="#">Machine Learning</a>
+        </li>
+        <li>
+          <a href="#">Artificial Intelligence</a>
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <a href="#">
+            <h3>Title Two</h3>
+          </a>
+        </li>
+        <li>
+          <a href="#">Blockchain</a>
+        </li>
+        <li>
+          <a href="#">Machine Learning</a>
+        </li>
+        <li>
+          <a href="#">Artificial Intelligence</a>
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <a href="#">
+            <h3>Title Three</h3>
+          </a>
+        </li>
+        <li>
+          <a href="#">Blockchain</a>
+        </li>
+        <li>
+          <a href="#">Machine Learning</a>
+        </li>
+        <li>
+          <a href="#">Artificial Intelligence</a>
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <a href="#">
+            <h3>Title Four</h3>
+          </a>
+        </li>
+        <li>
+          <a href="#">Blockchain</a>
+        </li>
+        <li>
+          <a href="#">Machine Learning</a>
+        </li>
+        <li>
+          <a href="#">Artificial Intelligence</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+<!-- Página de registro -->
+  <section id="auth" style="display: none;">
+        <div id="loginForm" style="display: none;">
+            <h2 class="titulosesion">Iniciar Sesión</h2>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <select id="role">
+                <option value="estudiante">Estudiante</option>
+                <option value="docente">Docente</option>
+                <option value="admin">Administrador</option>
+            </select>
+            <button onclick="login()">Ingresar</button>
+            <p class="registrarse">¿Nuevo? <a href="#" onclick="toggleRegister()" class="registrate">Regístrate</a></p>
+        </div>
+
+        <div id="registerForm" style="display: none;">
+            <h2 class="titulosesion">Registro</h2>
+            <input type="text" id="name" placeholder="Nombre completo" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <input type="password" id="regPassword" placeholder="Contraseña" required>
+            <select id="regRole">
+                <option value="estudiante">Estudiante</option>
+                <option value="docente">Docente</option>
+            </select>
+            <button onclick="register()">Registrar</button>
+            <p><a href="#" onclick="toggleRegister()" class="registrate">Volver a login</a></p>
+        </div>
+    </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>SMARTDERM Copyright</h3>
+  </footer>
+
+  <!-- Scroll Reveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="main.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
